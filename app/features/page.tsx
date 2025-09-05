@@ -1,0 +1,1 @@
+export const metadata={title:'Features'};export default function Page(){return(<section className='container py-12 prose'><h1>Features</h1><ul><li>Interactie‑dashboards</li><li>Templates voor upload/analyses</li><li>Portal (login volgt)</li></ul></section>);}
